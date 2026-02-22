@@ -1,0 +1,92 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+     background-color: #8c8e8f;
+    border-radius: 30px;
+    border: 1px solid black;
+    padding: 16px 32px;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+    color: black;
+}
+nav ul li a:hover{
+    text-decoration: none;
+    color: #373535;
+    font-weight: bold;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    
+}
+.dark{
+    background-color: #222;
+    color: white;
+}
+.dark header{
+    background-color: #333;
+    border-radius: 30px;
+    border: 1px solid white;
+    padding: 16px 32px;
+    align-items: center;
+}
+.dark nav ul li a{
+    color: white;
+}
+.dark nav ul li a:hover{
+    color: #ddd;
+}
+ button{
+    background-color: #555;
+    border: none;
+    border-radius: 50%;
+    background: none;
+    cursor: pointer;
+}
+li{
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    list-style-type: none;
+}
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-image: url('/a-mysterious-figure-stands-atop-a-hill-overlooking-a-ruined-city-in-the-witcher-1920x1080-v8lpt2lmngspyaea.jpg');
+    background-repeat: no-repeat;
+    image
+}
+main{
+    max-width: 1200px;
+    margin: 5px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    color : white;
+
+}
+#watch{
+background-color: rgb(0, 102, 255);
+border-radius: 10%;
+width: 100px;
+height: 30px;
+color : white
+}
+#more{
+width: 100px;
+height: 30px;
+
+
+color: #f0f0f0;
+border: 1px solid blue;
+border-radius: 10%;
+}
